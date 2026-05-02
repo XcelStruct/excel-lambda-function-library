@@ -1,18 +1,35 @@
-# Excel Lambda Function Library
-
-A collection of reusable [LAMBDA](https://support.microsoft.com/en-us/office/lambda-function-bd212d27-1cd1-4321-a34a-ccbf254b8b67) functions for Microsoft Excel, designed to work with the **[Lambda Function Manager](https://appsource.microsoft.com/en-us/product/office/WA200007350)** Excel web add-in.
-
----
-
 ## What is this?
 
-This library provides ready-to-use Excel LAMBDA functions covering geometry, coordinate operations, section properties, array utilities, interpolation, loop constructs, and more. Each function is stored as a `.json` file and can be imported directly into your Excel workbook via the **Lambda Function Manager** add-in — no VBA, no external tools required.
+[Excel's LAMBDA functions](https://support.microsoft.com/en-us/office/lambda-function-bd212d27-1cd1-4321-a34a-ccbf254b8b67) unlock powerful spreadsheet development, enabling complex formulas for advanced calculations like geometry, data processing, and simulations—without VBA or external scripts.
+
+However, Excel lacks native tools for managing, reusing, and versioning these functions across workbooks. This repository solves that:
+
+- Acts as the single source of truth for a growing library of reusable LAMBDA functions (stored as .json files).
+- Leverages GitHub for easy tracking of changes, collaboration, and releases.
+- Integrates seamlessly with the [Lambda Function Manager Excel web add-in](https://github.com/lucas0623/excel-lambda-function-library/releases/tag/v1.0.0.1): simply sideload the add-in, browse to the Functions/ folder, and import/export functions directly into your worksheets/workbooks.
+
+Current coverage includes geometry (e.g., Dist, AngleBetween3Points, FindNearestPoint), plotting utilities (e.g., ConvertLineDataForPlot), table operations (e.g., GetTableRange), and more—with full documentation (still in progress) in the Documentation/ folder. Open this repo as an [Obsidian](https://obsidian.md/) vault to navigate via linked notes, examples, and math derivations.
+
+Imported functions persist in your workbook and work in any Excel version supporting LAMBDA (Excel 365/2021+). No permanent installation required—just sideload the add-in for testing and development! 🚀
+
+
 
 ---
 
 ## Installation
 
-> ⚙️ *This section will be completed later.*
+**1. Install the Lambda Function Manager add-in**
+- Download the manifest.xml file from this repository.
+- Sideload it into Excel by following [Microsoft Guidelines](https://learn.microsoft.com/en-us/office/dev/add-ins/testing/create-a-network-shared-folder-catalog-for-task-pane-and-content-add-ins)
+  
+**2. Load functions into your workbook**
+- Open the add-in task pane in Excel.
+- Navigate to the **Library tab** and click **Browse**
+- Select the **Functions** folder from the local clone of this repository.
+- The add-in automatically reads .json files containing Lambda functions, loads them into your active worksheet/workbook, and supports exporting changes back to JSON. <img width="1519" height="1243" alt="image" src="https://github.com/user-attachments/assets/447a9d16-47f8-4e1f-a7bb-d43f0fe6d1e8" />
+
+**3. Explore as an Obsidian vault:**
+- Open this repository directly in [Obsidian](https://obsidian.md/) to browse, document, review, and extend the Lambda library using linked notes in the Documentation/ folder. <img width="1156" height="1292" alt="image" src="https://github.com/user-attachments/assets/3c224d49-9478-47c4-82b0-af27c86ae22a" />
 
 ---
 

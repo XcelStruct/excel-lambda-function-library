@@ -233,9 +233,3 @@ Pull requests are welcome. Each function should have its own `.json` file in `Fu
   "allChildren": []
 }
 ```
-
----
-
-## License
-
-See [LICENSE](LICENSE) for details.
